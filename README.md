@@ -1,50 +1,88 @@
-# Welcome to your Expo app 👋
+# Ansh Bookings 📅
+### "Bharat to the World" – Professional Scheduling, Simplified.
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Ansh Bookings is a high-performance, minimalist scheduling application built for the modern Indian professional. It provides a clean, monochromatic interface for managing availability and booking appointments without the complexity of traditional tools.
 
-## Get started
+---
 
-1. Install dependencies
+## ✨ Features
 
-   ```bash
-   npm install
-   ```
+- **Monochromatic UI**: A premium "Ansh Apps" aesthetic with full support for System Dark Mode.
+- **Smart Availability**: Define custom time ranges, buffer times, and recurring schedules.
+- **Instant Booking Links**: Generate and share professional booking links instantly.
+- **Smart Address Lookup**: Integrated Indian Post Pincode API for automatic city and state population.
+- **Mobile-First Design**: Optimized for high-speed touch interactions and haptic feedback.
+- **Themed Components**: Consistent design language across all screens via a unified `ThemeContext`.
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## 🎨 Design System
 
-In the output, you'll find options to open the app in a
+This project follows the **Ansh Apps Style Guide**:
+- **High Contrast**: Pure Blacks (`#000000`) and Whites (`#FFFFFF`).
+- **Modern Geometry**: 12px corner radius for inputs, 28px/full rounding for primary buttons.
+- **Architectural Spacing**: Strict 24px horizontal gutters for a spacious, professional feel.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 🛠️ Technology Stack
 
-## Get a fresh project
+- **Framework**: [Expo](https://expo.dev) / React Native
+- **Language**: TypeScript
+- **Navigation**: Expo Router (File-based routing)
+- **State Management**: React Context API
+- **Icons**: Ionicons (Vector Icons)
+- **Feedback**: Expo Haptics
 
-When you're ready, run:
+---
 
+## 🚀 Getting Started
+
+### 1. Prerequisites
+Ensure you have [Node.js](https://nodejs.org/) installed on your machine.
+
+### 2. Installation
+Clone the repository and install dependencies:
 ```bash
-npm run reset-project
+npm install
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### 3. Running the App
+Start the development server:
+```bash
+npx expo start
+```
+- Press `a` for Android Emulator.
+- Prees `i` for iOS Simulator.
+- Scan the QR code with the **Expo Go** app to run on a physical device.
 
-## Learn more
+---
 
-To learn more about developing your project with Expo, look at the following resources:
+## 📁 Project Structure
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+- **`/app`**: Component-based routing and main screens.
+- **`/components`**: Reusable themed UI elements and shared layouts.
+- **`/context`**: Global application states (Theme, Auth, Preferences).
+- **`/constants`**: Design tokens, colors, and static configuration.
+- **`/hooks`**: Custom React hooks for theme and hardware interactions.
+- **`/assets`**: Project-wide images, fonts, and branding assets.
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
+## 🏗️ Building for Production
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+To create a production build, use [EAS Build](https://docs.expo.dev/build/introduction/):
+```bash
+npx eas build --platform android
+# or
+npx eas build --platform ios
+```
+
+---
+
+## 🤝 Contributing
+For internal development, please follow the **Bharat to the World** design philosophy: keep it clean, keep it fast, and keep it monochromatic.
+
+---
+
+© 2026 Ansh Apps. All rights reserved.
